@@ -1,0 +1,31 @@
+/* Harbour Lights FC — page frame: a night ground around a fixed 1280x800 canvas. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #071018;
+}
+body {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #173a4d 0%, rgba(23, 58, 77, 0) 62%),
+    linear-gradient(180deg, #0a1a26 0%, #050c13 100%);
+}
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  display: block;
+  touch-action: none;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.65);
+}
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
